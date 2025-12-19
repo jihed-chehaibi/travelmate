@@ -1,147 +1,177 @@
-🚀 TravelMate — Mobile App avec Expo & Mock Backend
+🚀 TravelMate — Application Mobile de Gestion de Voyages
 
-TravelMate est une application mobile conçue avec Expo (React Native + TypeScript) pour visualiser, gérer et consulter des voyages (trips).
-Elle utilise un serveur mock backend (Node.js/Express) pour simuler une API REST simple à des fins de développement.
+TravelMate est une application mobile développée avec Expo (React Native + TypeScript) permettant aux utilisateurs de planifier, organiser et suivre leurs voyages.
+L’application repose sur une architecture frontend mobile + mock backend REST, idéale pour le développement, les tests et la démonstration fonctionnelle.
 
-🧰 Table des matières
+📌 Aperçu du projet
 
-📌 Aperçu
+TravelMate offre une expérience mobile moderne pour la gestion de voyages :
 
-📦 Structure du projet
+Visualisation détaillée des voyages
 
-🧪 Fonctionnalités principales
+Gestion d’activités et journal de voyage
 
-🧩 Technologies utilisées
+Carte interactive et fonctionnalités sociales
 
-🛠️ Installation & Setup (Local)
+Interface fluide avec animations
 
-- Backend
-
-- Frontend
-
-📱 Guide Expo Go (Téléphone)
-
-🧠 Conseils pour contribution
-
-📄 License
-
-📌 Aperçu
-
-* Cette application mobile offre :
-
-* Affichage de listes de voyages
-
-* Navigation mobile cross-platform iOS / Android
-
-* Communication avec un backend mock pour les données de trips
-
-* Architecture claire séparant frontend et backend
-
-📁 Structure du projet
+📁 Architecture du projet
 travelmate/
 │
-├── Frontend/           # Application Expo (React Native & TS)
+├── frontend/           # Application mobile Expo (React Native & TypeScript)
 │
-└── mock-backend/       # API Mock (Express)
+└── mock-backend/       # Backend mock (Node.js / Express)
 
-🧪 Fonctionnalités principales
+✨ Fonctionnalités principales
+🧳 Gestion des voyages
 
-✔ Voir la liste des voyages
-✔ Visualiser les détails d’un trip
-✔ Consommer des données REST du mock backend
-✔ Compatible Expo Go pour tests sur téléphone
+📄 Écran détail voyage
+*Affichage complet d’un voyage incluant :
+
+-Photos
+
+-Destination
+
+-Dates
+
+-Liste des activités associées
+
+⭐ Favoris
+
+-Marquer un voyage comme favori
+
+-Accès rapide à la liste des voyages favoris
+
+🔍 Recherche & filtres
+
+-Recherche par destination
+
+-Filtres par statut : voyages à venir, passés, en cours (à venir)
+
+🗺️ Activités & planification
+
+✏️ CRUD Activités
+
+-Créer, modifier et supprimer des activités dans un voyage
+
+-Organisation claire des étapes du voyage
+
+📝 Journal de voyage
+
+-Système de notes par voyage
+
+-Ajout de contenu riche (texte, dates, commentaires)
+
+🧭 Carte & visualisation
+
+🗺️ Carte interactive
+
+-Affichage des voyages sur une carte
+
+-Intégration de react-native-maps
+
+-Visualisation géographique des destinations
+
+👤 Utilisateur & social
+
+👤 Profil utilisateur
+
+-Modification des informations du profil
+
+-Upload d’avatar
+
+-Statistiques personnelles (nombre de voyages, activités, etc.)
+
+📤 Partage social
+
+-Partager un voyage avec d’autres utilisateurs
+
+-Fonctionnalité de partage externe (applications sociales)
+
+🎨 Expérience utilisateur
+
+🎞️ Animations & transitions
+
+-Transitions fluides entre écrans
+
+-Animations de listes et composants
+
+-Intégration de Reanimated pour une UX moderne
 
 🧩 Technologies utilisées
-🧠 Frontend
+📱 Frontend
 
-+ Expo (React Native)
+Expo
 
-+ TypeScript
+React Native
 
-+ React Navigation
+TypeScript
 
-+ Axios / fetch (API calls)
+React Navigation
 
-🛠️ Mock Backend
+React Native Maps
 
-* Node.js
+Reanimated
 
-* Express
+🛠️ Backend (Mock)
 
-* JSON / API simulée
+Node.js
 
-🛠️ Installation & Setup (Local)
+Express
+
+API REST mock
+
+Multer (upload fichiers)
+
+JWT (authentification simulée)
+
+🛠️ Installation & Lancement
 📌 Prérequis
 
-Assure-toi d’avoir installé sur ta machine :
+Node.js ≥ 18
 
-node >= 18
 npm ou yarn
-Expo CLI
 
-▶️ Backend (mock)
+Expo Go installé sur le téléphone
 
-Ouvre un terminal à la racine :
+Téléphone et PC sur le même réseau Wi-Fi
 
+▶️ Lancer le backend mock
 cd mock-backend
 npm install
 npm run dev
 
 
-💡 Par défaut, le serveur mock écoute sur :
+Serveur disponible sur :
 
 http://<IP_DE_TON_PC>:4000
 
-▶️ Frontend (Expo)
-
-Ouvre un autre terminal :
-
-cd Frontend
+▶️ Lancer le frontend Expo
+cd frontend
 npm install
 npx expo start
 
 
-Expo démarre :
-
-un QR Code s’affiche
-
-ouvre-le avec Expo Go sur ton téléphone
-
-📱 Guide Expo Go (Téléphone)
-
-⚠️ Sur téléphone, ne jamais utiliser localhost comme URL du backend.
-App Expo ne comprend pas localhost quand l’app tourne sur le tel.
-
-🔍 1) Trouver ton IP locale
-
-Dans un terminal :
-
-# Windows
-ipconfig
-
-# Mac / Linux
-ifconfig
-
-
-📌 Exemple d’IP trouvée :
-
-192.168.1.42
-
-📌 2) Mettre à jour l’URL du backend
-
-Dans ton frontend, cherche le fichier API ou config (par exemple services/api.ts) et remplace :
-
-❌ Mauvais :
-
-const BASE_URL = "http://localhost:4000";
-
-
-✅ Correct :
-
-const BASE_URL = "http://192.168.1.42:4000";
-
-🔄 3) Relancer Expo
-npx expo start -c
-
-
 Scanne le QR Code avec Expo Go.
+
+📱 Configuration Expo Go (IMPORTANT)
+
+⚠️ Sur téléphone, ne jamais utiliser localhost pour l’API.
+
+1️⃣ Trouver l’IP locale du PC
+ipconfig   # Windows
+ifconfig   # Mac / Linux
+
+
+Exemple :
+
+192.168.1.15
+
+2️⃣ Modifier l’URL du backend
+
+Dans le fichier API du frontend (ex : services/api.ts) :
+
+export const BASE_URL = "http://192.168.1.15:4000";
+
+3️⃣ Redémarrer Expo
+npx expo start -c
