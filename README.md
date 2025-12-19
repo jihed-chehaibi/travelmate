@@ -15,9 +15,9 @@ Elle utilise un serveur mock backend (Node.js/Express) pour simuler une API REST
 
 🛠️ Installation & Setup (Local)
 
-Backend
+- Backend
 
-Frontend
+- Frontend
 
 📱 Guide Expo Go (Téléphone)
 
@@ -27,15 +27,15 @@ Frontend
 
 📌 Aperçu
 
-Cette application mobile offre :
+* Cette application mobile offre :
 
-Affichage de listes de voyages
+* Affichage de listes de voyages
 
-Navigation mobile cross-platform iOS / Android
+* Navigation mobile cross-platform iOS / Android
 
-Communication avec un backend mock pour les données de trips
+* Communication avec un backend mock pour les données de trips
 
-Architecture claire séparant frontend et backend
+* Architecture claire séparant frontend et backend
 
 📁 Structure du projet
 travelmate/
@@ -54,21 +54,21 @@ travelmate/
 🧩 Technologies utilisées
 🧠 Frontend
 
-Expo (React Native)
++ Expo (React Native)
 
-TypeScript
++ TypeScript
 
-React Navigation
++ React Navigation
 
-Axios / fetch (API calls)
++ Axios / fetch (API calls)
 
 🛠️ Mock Backend
 
-Node.js
+* Node.js
 
-Express
+* Express
 
-JSON / API simulée
+* JSON / API simulée
 
 🛠️ Installation & Setup (Local)
 📌 Prérequis
