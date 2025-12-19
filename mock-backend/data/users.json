@@ -1,0 +1,52 @@
+[
+  {
+    "id": "9bbc1354-dbf9-48d3-8cbc-e2f771c88101",
+    "name": "Jihed",
+    "email": "chehaibi@gmail.com",
+    "password": "$2b$10$MxG8j5H6rdfAcYsHO0HdguXSkdnvfJUauWV3AlhEALGSNllmwgIzq",
+    "roles": [
+      "student"
+    ],
+    "createdAt": "2025-12-18T10:07:08.072Z"
+  },
+  {
+    "id": "9e68b31d-cded-4de3-90ff-fc07054f7cde",
+    "name": "Test",
+    "email": "test@gmail.com",
+    "password": "$2b$10$bnEN28UTWGns93QT8lNgeu7WUBpf45M0jeXeeCnO1BBWb9G1Xx5v.",
+    "roles": [
+      "student"
+    ],
+    "createdAt": "2025-12-18T10:19:12.709Z"
+  },
+  {
+    "id": "4f590203-da7f-448e-9af7-58e44f4be987",
+    "name": "Test",
+    "email": "test@example.com",
+    "password": "password123",
+    "roles": [
+      "user"
+    ],
+    "createdAt": "2025-12-18T13:12:13.006Z"
+  },
+  {
+    "id": "ddca908e-588b-4951-82c9-78b5fe4f8b97",
+    "name": "Jihed Chehaibi",
+    "email": "jihedchehaibi@gmail.com",
+    "password": "$2b$10$o1W3vHEeqLPHdLYzbOWFIuyjRHMARUj/1ZjIwsHtBnA0htyRrkZIe",
+    "roles": [
+      "user"
+    ],
+    "createdAt": "2025-12-19T08:27:16.481Z"
+  },
+  {
+    "id": "460148e0-077c-4a40-8ff9-0433b48d9879",
+    "name": "Jihed Chehaibi",
+    "email": "test1@gmail.com",
+    "password": "$2b$10$aeq1qmM3Fj.S8KZDBzg/r.r8hKIyz.qUXATI1TFAX7vfTFWnHdRvy",
+    "roles": [
+      "user"
+    ],
+    "createdAt": "2025-12-19T08:42:23.800Z"
+  }
+]
